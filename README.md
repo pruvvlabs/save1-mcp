@@ -5,7 +5,8 @@ Official public read-only **Model Context Protocol (MCP)** server for **세이�
 - Website: https://save1.app/
 - Canonical JSON API: https://save1.app/api/public/geo-rates.json
 - LLMs Guide: https://save1.app/llms.txt · https://save1.app/llms-full.txt
-- Operator: PruvvLabs Inc. (help@save1.app)
+- Operator: PruvvLabs Inc. (프루브랩스 주식회사)
+- Support: KakaoTalk Channel '세이브원' 1:1 chat (24 hours)
 
 ## Features
 - **Zero external dependencies**: runs on standard Python 3.9+.
